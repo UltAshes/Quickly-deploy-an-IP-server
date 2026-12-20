@@ -1,0 +1,10 @@
+# 本地保存的服务器 IP（每个使用者自己生成，不要提交）
+server-ip.txt
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
